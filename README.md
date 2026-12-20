@@ -4,7 +4,7 @@
 
 ## Hi there 
 
-**Data Scientist & AI Engineer** @ Join Venture AI  
+**Data Scientist & AI Engineer**  
 BSc in Computer Science from BRAC University 🇧🇩
 
 ---
